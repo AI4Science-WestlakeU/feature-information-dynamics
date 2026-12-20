@@ -33,13 +33,12 @@ Project-specific code is [MIT licensed](LICENSE). Upstream notices are retained 
 ## Citation
 
 ```bibtex
-@misc{pan2026featureinformationdynamicsdiffusion,
+@inproceedings{
+  pan2026feature,
   title={Feature Information Dynamics in Diffusion},
   author={Jia-Shu Pan and Tao Zhang and Yufei Huang and Yanjun Sheng and Tailin Wu},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
   year={2026},
-  eprint={2610.08626},
-  archivePrefix={arXiv},
-  primaryClass={stat.ML},
-  url={https://arxiv.org/abs/2610.08626}
+  url={https://openreview.net/forum?id=WDfD9WTJeJ}
 }
 ```
